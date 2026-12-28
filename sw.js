@@ -1,5 +1,5 @@
 /* Offline-cache voor het opnameformulier: eerst netwerk (altijd de nieuwste versie), anders de cache. */
-const CACHE = 'opname-poort6-20261228-1500';
+const CACHE = 'opname-poort6-20261228-1520';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
